@@ -9,7 +9,7 @@
     "url": "https://lucreshop.com.br"
   },
   "homepage": "https://app.lucreshop.com.br/downloads/plugin/guia.html",
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://app.lucreshop.com.br/downloads/plugin/guia.html",
   "supportUrl": "https://app.lucreshop.com.br/downloads/plugin/guia.html#suporte",
   "privacyPolicyUrl": "https://lucreshop.com.br/politica-de-privacidade",

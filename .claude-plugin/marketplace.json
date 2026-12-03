@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "lucreshop",
-      "source": "./",
+      "source": "./claude",
       "description": "Conecte o LucreShop ao seu assistente de IA para selecionar ofertas, revisar a fila das campanhas e escolher as fotos das prévias e dos itens.",
       "category": "productivity",
       "homepage": "https://app.lucreshop.com.br/downloads/plugin/guia.html"
