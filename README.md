@@ -4,6 +4,8 @@ Plugin oficial do LucreShop para assistentes de IA. Use sua conta do LucreShop p
 
 ## Conectar
 
+No ChatGPT Desktop (Mac ou Windows), baixe o pacote `.zip` para ChatGPT no guia, abra **Plugins → Adicionar** e envie o arquivo; na web (Business/Enterprise), adicione o servidor MCP manualmente conforme o guia. [Guia de instalação](https://app.lucreshop.com.br/downloads/plugin/guia.html)
+
 No Claude Desktop, baixe o pacote para Claude e siga as instruções de instalação do guia. [Guia de instalação](https://app.lucreshop.com.br/downloads/plugin/guia.html)
 
 No Claude Code, adicione o marketplace do LucreShop e instale o plugin:
