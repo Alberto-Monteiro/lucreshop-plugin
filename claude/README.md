@@ -6,6 +6,6 @@ Selecione ofertas de marketplaces, revise a fila das campanhas e acompanhe impor
 
 O conector MCP do LucreShop usa OAuth para vincular sua conta ao projeto e às permissões escolhidas. Conforme a operação, o conector consulta campanhas, ofertas, mensagens, imagens e recibos de importação. As alterações confirmadas, como mensagens enviadas à fila e imagens substituídas, são salvas no LucreShop.
 
-Para ambientar uma foto, a skill de revisão de fila pode pedir à ferramenta de imagem habilitada pelo usuário que gere um cenário a partir de uma descrição. O LucreShop combina esse cenário com a foto original na tela de revisão. Você também pode escolher uma imagem pronta e fornecê-la ao LucreShop como arquivo ou link HTTPS. O processamento pela ferramenta de imagem segue a política do serviço escolhido pelo usuário.
+Para substituir uma foto na prévia ou na fila, forneça uma imagem pronta como arquivo ou link HTTPS direto. O LucreShop recebe a imagem pelo conector MCP e aplica a troca à oferta escolhida após sua aprovação.
 
 Os dados operacionais ficam no LucreShop enquanto forem necessários à operação. Você pode revogar o acesso do assistente em **Conexões de IA**. [Política de Privacidade](https://lucreshop.com.br/politica-de-privacidade)
