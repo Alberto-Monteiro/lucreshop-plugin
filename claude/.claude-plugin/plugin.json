@@ -1,7 +1,7 @@
 {
   "name": "lucreshop",
   "displayName": "LucreShop",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Conecte o LucreShop ao seu assistente de IA para selecionar ofertas, revisar a fila das campanhas e escolher as fotos das prévias e dos itens.",
   "author": {
     "name": "LucreShop",
@@ -9,6 +9,8 @@
     "url": "https://lucreshop.com.br"
   },
   "homepage": "https://app.lucreshop.com.br/downloads/plugin/guia.html",
+  "license": "Apache-2.0",
+  "keywords": ["afiliados", "ofertas", "shopee", "mercado-livre", "amazon", "magalu", "whatsapp", "telegram"],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://app.lucreshop.com.br/downloads/plugin/guia.html",
   "supportUrl": "https://app.lucreshop.com.br/downloads/plugin/guia.html#suporte",
